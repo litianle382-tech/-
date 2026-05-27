@@ -1,0 +1,61 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body, #app {
+  width: 100%;
+  min-width: 0;
+  min-height: 100%;
+  font-family: 'Inter', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+:root {
+  --bg-primary: #0a0e17;
+  --bg-secondary: #111827;
+  --bg-card: rgba(17, 25, 42, 0.85);
+  --border-color: rgba(56, 189, 248, 0.1);
+  --accent: #38bdf8;
+  --accent-glow: rgba(56, 189, 248, 0.3);
+  --danger: #f43f5e;
+  --warning: #f59e0b;
+  --success: #10b981;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+}
+
+/* Element Plus 暗色主题覆盖 */
+.el-menu { border-right: none !important; background: transparent !important; }
+.el-menu-item { color: var(--text-secondary) !important; font-size: 14px !important; height: 44px !important; line-height: 44px !important; margin: 2px 8px !important; border-radius: 8px !important; }
+.el-menu-item:hover { background: rgba(56, 189, 248, 0.06) !important; color: var(--text-primary) !important; }
+.el-menu-item.is-active { background: rgba(56, 189, 248, 0.1) !important; color: var(--accent) !important; font-weight: 600 !important; }
+.el-card { background: var(--bg-card) !important; border: 1px solid var(--border-color) !important; border-radius: 12px !important; box-shadow: 0 4px 20px rgba(0,0,0,0.2) !important; }
+.el-card__body { padding: 20px 24px !important; }
+.el-table { --el-table-bg-color: transparent !important; --el-table-tr-bg-color: transparent !important; --el-table-header-bg-color: rgba(15, 23, 42, 0.6) !important; --el-table-border-color: var(--border-color) !important; --el-table-text-color: var(--text-primary) !important; --el-table-header-text-color: var(--text-secondary) !important; }
+.el-table th { font-weight: 500 !important; font-size: 13px !important; }
+.el-table td { font-size: 13px !important; color: #cbd5e1 !important; }
+.el-table--striped .el-table__body tr.el-table__row--striped td { background: rgba(255,255,255,0.01) !important; }
+.el-table__body tr:hover td { background: rgba(56, 189, 248, 0.03) !important; }
+.el-button--primary { --el-button-bg-color: var(--accent) !important; --el-button-border-color: var(--accent) !important; --el-button-hover-bg-color: #7dd3fc !important; }
+.el-pagination { --el-pagination-text-color: var(--text-secondary) !important; --el-pagination-hover-color: var(--accent) !important; }
+.el-input__wrapper { background: rgba(15, 23, 42, 0.6) !important; border: 1px solid var(--border-color) !important; box-shadow: none !important; }
+.el-input__inner { color: var(--text-primary) !important; }
+.el-select .el-input__wrapper { background: rgba(15, 23, 42, 0.6) !important; }
+.el-dialog { background: var(--bg-secondary) !important; border: 1px solid var(--border-color) !important; border-radius: 12px !important; --el-dialog-title-font-size: 16px !important; }
+.el-dialog__title { color: var(--text-primary) !important; }
+.el-progress-bar__outer { background: rgba(255,255,255,0.05) !important; }
+.el-tabs__item { color: var(--text-secondary) !important; }
+.el-tabs__item.is-active { color: var(--accent) !important; }
+.el-tabs__active-bar { background: var(--accent) !important; }
+.el-statistic__head { color: var(--text-muted) !important; font-size: 13px !important; }
+.el-statistic__number { color: var(--text-primary) !important; }
+.el-pagination button, .el-pager li { background: transparent !important; color: var(--text-secondary) !important; }
+.el-pager li.is-active { background: var(--accent) !important; color: #fff !important; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(56, 189, 248, 0.2); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(56, 189, 248, 0.4); }
